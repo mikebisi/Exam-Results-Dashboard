@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Exam Results Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- add "dark" to the app class to enable dark mode -->
+  <div class="app">
+    <div class="card hdr">
+      <div class="title">Exam Results</div>
+      <div class="meta">Student: Atoyebi Micheal · ID: HM-2003-0041 · Section: 2005 Q3</div>
+    </div>
+
+    <div class="grid">
+      <!-- left: subject list / grades -->
+      <div class="card">
+        <div class="card-head">
+          <div class="h">Courses & Grades</div>
+          <div class="muted">Sorted by subject</div>
+        </div>
+
+        <div class="table">
+          <!-- table header -->
+          <div class="row head">
+            <div class="cell col-subject">Subject</div>
+            <div class="cell col-code">Code</div>
+            <div class="cell col-grade">Grade</div>
+            <div class="cell col-score">Score</div>
+            <div class="cell col-credit">Credit</div>
+            <div class="cell col-status">Status</div>
+          </div>
+
+          <!-- sample rows -->
+          <div class="row">
+            <div class="cell col-subject">Anatomy</div>
+            <div class="cell col-code">ANAT101</div>
+            <div class="cell col-grade">A</div>
+            <div class="cell col-score">92</div>
+            <div class="cell col-credit">3</div>
+            <div class="cell col-status"><span class="tag">Pass</span></div>
+          </div>
+
+          <div class="row">
+            <div class="cell col-subject">Pharmacology</div>
+            <div class="cell col-code">PHAR201</div>
+            <div class="cell col-grade">B+</div>
+            <div class="cell col-score">86</div>
+            <div class="cell col-credit">3</div>
+            <div class="cell col-status"><span class="tag">Pass</span></div>
+          </div>
+
+          <div class="row">
+            <div class="cell col-subject">Clinical Nursing</div>
+            <div class="cell col-code">CLN310</div>
+            <div class="cell col-grade">A-</div>
+            <div class="cell col-score">90</div>
+            <div class="cell col-credit">4</div>
+            <div class="cell col-status"><span class="tag">Pass</span></div>
+          </div>
+
+          <div class="row">
+            <div class="cell col-subject">Microbiology</div>
+            <div class="cell col-code">MICR150</div>
+            <div class="cell col-grade">C</div>
+            <div class="cell col-score">65</div>
+            <div class="cell col-credit">2</div>
+            <div class="cell col-status"><span class="tag caution">Remedial</span></div>
+          </div>
+
+          <div class="row">
+            <div class="cell col-subject">Nutrition</div>
+            <div class="cell col-code">NUTR120</div>
+            <div class="cell col-grade">B</div>
+            <div class="cell col-score">80</div>
+            <div class="cell col-credit">2</div>
+            <div class="cell col-status"><span class="tag">Pass</span></div>
+          </div>
+
+          <div class="row">
+            <div class="cell col-subject">Psychology</div>
+            <div class="cell col-code">PSY100</div>
+            <div class="cell col-grade">B-</div>
+            <div class="cell col-score">78</div>
+            <div class="cell col-credit">2</div>
+            <div class="cell col-status"><span class="tag">Pass</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- right: performance summary (no charts) -->
+      <div class="card summary">
+        <div class="card-head">
+          <div class="h">Performance Summary</div>
+          <div class="muted">Overview (no charts)</div>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <div class="num">3.56</div>
+            <div class="lab">GPA</div>
+          </div>
+
+          <div class="stat">
+            <div class="num">6</div>
+            <div class="lab">Total Subjects</div>
+          </div>
+
+          <div class="stat">
+            <div class="num">2</div>
+            <div class="lab">Distinctions (A/A-)</div>
+          </div>
+
+          <div class="stat">
+            <div class="num">1</div>
+            <div class="lab">Remedial Required</div>
+          </div>
+        </div>
+
+        <div class="notes">
+          <div class="muted small">Notes</div>
+          <div>- Microbiology requires remediation before progression.</div>
+          <div>- Cumulative GPA is provisional until results are ratified.</div>
+        </div>
+
+        <div class="cta-row">
+          <div class="muted small">Actions</div>
+          <div class="row-actions">
+            <div class="btn">Download PDF</div>
+            <div class="btn ghost">Print</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card footer muted small">
+      <div>Report generated: September 7, 2007 · University Of Ilorin</div>
+    </div>
+  </div>
+</body>
+
+</html>
